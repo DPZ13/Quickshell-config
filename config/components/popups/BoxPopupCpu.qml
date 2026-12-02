@@ -1,10 +1,12 @@
 import Quickshell
 import QtQuick
 import Quickshell.Wayland
-import "../../../config"
+import qs.config
+import qs.modules
 
 Rectangle {
-    property real currentCpu: 0
+
+    CpuModule {id: cpuModule}
 
     Icons { id: icon }
     implicitWidth: 250
@@ -15,6 +17,11 @@ Rectangle {
 
     color: col.bg
     border.color: col.border
+
+    Text {
+        anchors.left: parent.left
+        text: "text"
+    }
 
     Rectangle {
         implicitWidth: 60

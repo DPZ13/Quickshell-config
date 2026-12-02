@@ -1,7 +1,9 @@
 import QtQuick
 import QtQuick.Shapes
+import qs.modules
 
 Rectangle {
+    CpuModule {id: cpuModule}
     id: root
 
     property bool isActive: false

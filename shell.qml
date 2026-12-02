@@ -40,9 +40,7 @@ PanelWindow {
     Icons { id: icon }
 
     // modules
-    CpuModule { 
-        id: cpuModule 
-        }
+    CpuModule {}
 
     // popups
     CpuPopup { id: cpuPopup }

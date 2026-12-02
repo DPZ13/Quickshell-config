@@ -33,36 +33,20 @@ Item {
             anchors.centerIn: parent
             spacing: 15
             BoxPopupCpu { 
-                id: cpuUsage0
-                currentCpu: 1
                 }
             BoxPopupCpu { 
-                id: cpuUsage1
-                currentCpu: 2
-            }
-                BoxPopupCpu { 
-                id: cpuUsage2
-                currentCpu: 3
-            }
-                BoxPopupCpu { 
-                id: cpuUsage3
-                currentCpu: 4
             }
             BoxPopupCpu { 
-                id: cpuUsage4
-                currentCpu: 5
             }
-                BoxPopupCpu { 
-                id: cpuUsage5
-                currentCpu: 6
+            BoxPopupCpu { 
             }
-                BoxPopupCpu { 
-                id: cpuUsage6
-                currentCpu: 7
+            BoxPopupCpu { 
             }
-                BoxPopupCpu { 
-                id: cpuUsage7
-                currentCpu: 8
+            BoxPopupCpu {
+            }
+            BoxPopupCpu {
+            }
+            BoxPopupCpu {
             }
         }
     }
