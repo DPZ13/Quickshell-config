@@ -43,7 +43,7 @@ PanelWindow {
     CpuModule {}
 
     // popups
-    CpuPopup { id: cpuPopup }
+    CpuPopup {}
 
     // widget
     Row {

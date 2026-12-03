@@ -35,7 +35,7 @@ Rectangle {
         border.width: 1
 
         Text {
-            text: currentCpu
+            text: cpuModule.currentCpu[1]
             color: col.text
             anchors.left: parent.left
             anchors.leftMargin: 4
